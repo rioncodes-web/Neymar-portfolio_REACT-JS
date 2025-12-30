@@ -1,0 +1,14 @@
+/* ---------- font links ------------ */
+@import url('https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Vollkorn:ital,wght@0,400..900;1,400..900&display=swap');
+
+
+a{
+    transition: all linear .4s;
+}
+a:hover{
+    transform: scale(1.1);
+box-shadow: -9px -2px 24px -5px rgba(0,0,0,0.75);
+-webkit-box-shadow: -9px -2px 24px -5px rgba(0,0,0,0.75);
+-moz-box-shadow: -9px -2px 24px -5px rgba(0,0,0,0.75);
+}
